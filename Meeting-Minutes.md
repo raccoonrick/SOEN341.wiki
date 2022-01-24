@@ -20,7 +20,7 @@ _**  Note:_**
  - Front-End: Tharsipa, Carla, Dina and Ahed
  - Back-End: Fida, Ricky, Jean-Philippe and Sharjanan
 
-### Meeting: 24-01-2022 :
+### Second Meeting: 24-01-2022 :
 - The meeting was through discord at 6:05 pm, end time at 6:20 pm.
 
 **_Attendance:_**
