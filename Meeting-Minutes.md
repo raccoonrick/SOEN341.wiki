@@ -19,3 +19,20 @@ _**  Note:_**
  - We separated the work- 4 people working on Back End and  4 people working on Front End
  - Front-End: Tharsipa, Carla, Dina and Ahed
  - Back-End: Fida, Ricky, Jean-Philippe and Sharjanan
+
+### Meeting: 24-01-2022 :
+- The meeting was through discord at 6:05 pm, end time at 6:20 pm.
+
+**_Attendance:_**
+ - Ahed Memas
+ - Jean-Philippe Forget
+ - Fida Inthesar
+ - Dina Yashaev
+ - Sharjanan Staniculas
+
+ **_Key points:_** 
+ - Discussion of backend coding
+ - Discussion of grading and task distribution - voting will be completed as soon as TA gets back to JP
+ - Jean-Philippe will be contacting TA for clarifications on commits and issues for the first Sprint 
+ - Backend team voted on languages/frameworks on discord 
+ - Logo to be voted on
