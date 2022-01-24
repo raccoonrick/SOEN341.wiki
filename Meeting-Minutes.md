@@ -10,7 +10,7 @@
  - Tharsipa Nadarajah
  - Carla Shawi 
 
-_**  Note:
+_**  Note:_**
   The meeting was recorded and shared with everyone, so members who couldn't attend the meeting can watch the recording.
 
  **_Key points:_** 
