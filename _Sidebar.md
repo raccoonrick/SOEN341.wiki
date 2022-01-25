@@ -1,4 +1,4 @@
-**Wiki**
+### **Soenify Wiki**
 
 * [Home](https://github.com/raccoonrick/SOEN341/wiki)
 
