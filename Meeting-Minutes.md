@@ -36,3 +36,8 @@ _**  Note:_**
  - Jean-Philippe will be contacting TA for clarifications on commits and issues for the first Sprint 
  - Backend team voted on languages/frameworks on discord 
  - Logo to be voted on
+
+
+***
+## Sprint 2:
+### First Meeting: 07-02-2022 :
