@@ -27,8 +27,9 @@ _**  Note:_**
  - Ahed Memas
  - Jean-Philippe Forget
  - Fida Inthesar
- - Dina Yashaev
  - Sharjanan Staniculas
+- Tharsipa Nadarajah
+ - Carla Shawi 
 
  **_Key points:_** 
  - Discussion of backend coding
@@ -40,4 +41,19 @@ _**  Note:_**
 
 ***
 ## Sprint 2:
+
 ### First Meeting: 07-02-2022 :
+- The meeting was through discord at 6:45 pm, end time at 7:06 pm.
+
+**_Attendance:_**
+ - Ahed Memas
+ - Jean-Philippe Forget
+ - Fida Inthesar
+ - Dina Yashaev
+ - Sharjanan Staniculas
+ - Ricky Mungcal
+
+**_Key points:_** 
+ - talked about some issues to be fixed on the github page. (JP will do that)
+ - decided how we're going to work on the core features.
+ - Back end team will do a meeting to discuss their parts as well as front end.
