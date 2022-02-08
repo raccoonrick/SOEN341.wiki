@@ -28,8 +28,8 @@ _**  Note:_**
  - Jean-Philippe Forget
  - Fida Inthesar
  - Sharjanan Staniculas
-- Tharsipa Nadarajah
- - Carla Shawi 
+ - Dina Yashaev
+
 
  **_Key points:_** 
  - Discussion of backend coding
@@ -49,9 +49,10 @@ _**  Note:_**
  - Ahed Memas
  - Jean-Philippe Forget
  - Fida Inthesar
- - Dina Yashaev
  - Sharjanan Staniculas
  - Ricky Mungcal
+ - Tharsipa Nadarajah
+ - Carla Shawi 
 
 **_Key points:_** 
  - talked about some issues to be fixed on the github page. (JP will do that)
