@@ -1,6 +1,6 @@
 ## Sprint 1:
 
-### First Meeting: 20-01-2022 :
+### First Meeting: 01-20-2022 :
 - The meeting was through zoom at 8 pm, for 30 minutes.
 
 **_Attendance:_**
@@ -20,7 +20,7 @@ _**  Note:_**
  - Front-End: Tharsipa, Carla, Dina and Ahed
  - Back-End: Fida, Ricky, Jean-Philippe and Sharjanan
 
-### Second Meeting: 24-01-2022 :
+### Second Meeting: 01-24-2022 :
 - The meeting was through discord at 6:05 pm, end time at 6:20 pm.
 
 **_Attendance:_**
@@ -42,7 +42,7 @@ _**  Note:_**
 ***
 ## Sprint 2:
 
-### First Meeting: 07-02-2022 :
+### First Meeting: 02-07-2022 :
 - The meeting was through discord at 6:45 pm, end time at 7:06 pm.
 
 **_Attendance:_**
@@ -58,3 +58,18 @@ _**  Note:_**
  - talked about some issues to be fixed on the github page. (JP will do that)
  - decided how we're going to work on the core features.
  - Back end team will do a meeting to discuss their parts as well as front end.
+
+### Meeting: 02-10-2022 :
+- The meeting was through discord at 8 pm, end time at 8:45 pm.
+
+**_Attendance:_**
+ - Jean-Philippe Forget
+ - Sharjanan Staniculas
+ - Ricky Mungcal
+
+**_Key points:_** 
+ - talked about the overall structure of the database
+ - designed a preliminary chart for the db structure
+ - Ricky will work on the user table and backend login feature
+ - Sharjanan will work on the product and category tables using PHP AND MySQL
+ - JP will work on how we can maintain the db on github
