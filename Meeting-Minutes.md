@@ -59,6 +59,23 @@ _**  Note:_**
  - decided how we're going to work on the core features.
  - Back end team will do a meeting to discuss their parts as well as front end.
 
+### Meeting: 02-07-2022 :
+- The meeting was through WhatsApp at 7:20 pm, end time at 7:45 pm.
+
+**_Attendance:_**
+ - Ahed Memas
+ - Dina Yashaev
+ - Tharsipa Nadarajah
+ - Carla Shawi 
+
+**_Key points:_** 
+ - Discussion about Front-End features 
+ - Distribution of tasks
+     - Product page - Tharsipa
+     - Categories and Login page - Carla
+     - Shopping Cart and Register page - Ahem
+     - Index page - Dina
+ 
 ### Meeting: 02-10-2022 :
 - The meeting was through discord at 8 pm, end time at 8:45 pm.
 
