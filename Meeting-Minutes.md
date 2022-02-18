@@ -90,3 +90,22 @@ _**  Note:_**
  - Ricky will work on the user table and backend login feature
  - Sharjanan will work on the product and category tables using PHP AND MySQL
  - JP will work on how we can maintain the db on github
+
+### Meeting: 02-17-2022 :
+- The meeting was through discord at 8 pm, end time at 8:35 pm.
+
+**_Attendance:_**
+ - Ahed Memas
+ - Jean-Philippe Forget
+ - Fida Inthesar
+ - Sharjanan Staniculas
+ - Ricky Mungcal
+ - Dina Yashaev
+
+
+**_Key points:_** 
+ - Determined the story points and priority of each user story
+ - Reviewed the issues for sprint#2 and the work that was done
+ - Reviewed the current features of the website on both the frontend and backend
+ - Opened a pull request to merge all the work done to this date onto the main branch
+ - Determined what needs to be done for sprint#3 and the problems that need to be fixed
