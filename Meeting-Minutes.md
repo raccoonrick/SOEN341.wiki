@@ -109,3 +109,35 @@ _**  Note:_**
  - Reviewed the current features of the website on both the frontend and backend
  - Opened a pull request to merge all the work done to this date onto the main branch
  - Determined what needs to be done for sprint#3 and the problems that need to be fixed
+
+***
+## Sprint 3:
+
+### First Meeting: 03-09-2022 :
+- The meeting was through discord at 8:30 pm, end time at 9:06 pm.
+
+**_Attendance:_**
+ - Ahed Memas
+ - Jean-Philippe Forget
+ - Fida Inthesar
+ - Sharjanan Staniculas
+ - Dina Yashaev
+ - Tharsipa Nadarajah
+ - Carla Shawi 
+
+**_Key points:_** 
+ - Completion of user stories for sprint 3 and 4 - to be completed on Saturday
+ - Core features to complete: 
+ > - adding a payment method
+ > - adding to cart / removing from cart
+ > - placing order
+ > - cancelling order
+ - Discussion of additional feature: propose ratings and reviews option to TA or fuzzing matching, keywords searching. TBD
+ - Architecture/ block diagram - JP will work on it and the backend team will add on to it.
+ - Discussion on test cases - backend doable, how about frontend? to discuss with TA.
+ - Promo code option added onto cart page
+ - Save payment method, will work on it if we have the time, a feature to add to profile. 
+ - Discussion on add to cart and the backend of it, as well as removing item from cart, once page refreshed, the item is back on. 
+
+
+
