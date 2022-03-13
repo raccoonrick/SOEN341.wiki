@@ -126,7 +126,7 @@ _**  Note:_**
  - Carla Shawi 
 
 **_Key points:_** 
- - Completion of user stories for sprint 3 and 4 - to be completed on Saturday
+ - Completion of user stories for sprint 3 and 4 
  - Core features to complete: 
  > - adding a payment method
  > - adding to cart / removing from cart
@@ -140,4 +140,21 @@ _**  Note:_**
  - Discussion on add to cart and the backend of it, as well as removing item from cart, once page refreshed, the item is back on. 
 
 
+### Meeting: 03-12-2022 :
+- The meeting was through discord at 8:35 pm, end time at 8:50 pm.
 
+**_Attendance:_**
+ - Ricky Mungcal
+ - Dina Yashaev
+ - Tharsipa Nadarajah
+ - Carla Shawi 
+
+**_Key points:_** 
+ - Meeting set on monday - mandatory attendance -> Completion of user stories for sprint 3 and 4 
+ - Core features to complete:  Backend team needs to meet and discuss
+ > - adding a payment method
+ > - adding to cart / removing from cart
+ > - placing order
+ > - cancelling order
+ - TA approved Rate and Review from user purchased products as an additional feature 
+  
