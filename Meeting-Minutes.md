@@ -158,3 +158,25 @@ _**  Note:_**
  > - cancelling order
  - TA approved Rate and Review from user purchased products as an additional feature 
   
+### Meeting: 03-14-2022 :
+- The meeting was through discord at 8:30 pm, end time at 9:05 pm.
+
+**_Attendance:_**
+ - Ricky Mungcal
+ - Dina Yashaev
+ - Tharsipa Nadarajah
+ - Carla Shawi 
+ - Ahed Memas
+ - Jean-Philippe Forget
+ - Fida Inthesar
+ - Sharjanan Staniculas
+
+**_Key points:_** 
+ - Completion of user stories for sprint 3 and 4 - Closed certain issues
+ - Core features to complete:  Backend team needs to meet and discuss
+ > - adding a payment method
+ > - adding to cart / removing from cart
+ > - placing order
+ > - cancelling order
+ - Task assignments - Ahed Block Diagram, & Fida backend portion Checking out. 
+ - Meeting Wednesday to see where we are at. 
