@@ -180,3 +180,23 @@ _**  Note:_**
  > - cancelling order
  - Task assignments - Ahed Block Diagram, & Fida backend portion Checking out. 
  - Meeting Wednesday to see where we are at. 
+
+### Meeting: 03-16-2022 :
+- The meeting was through discord at 9:00 pm, end time at 9:50 pm.
+
+**_Attendance:_**
+ - Ricky Mungcal
+ - Dina Yashaev
+ - Tharsipa Nadarajah
+ - Carla Shawi 
+ - Ahed Memas
+ - Jean-Philippe Forget
+ - Fida Inthesar
+ - Sharjanan Staniculas
+
+**_Key points:_** 
+ - Discussion of block diagram to be used and added to repository
+ - Core features to complete:  mostly completed, a few tweaks
+ - Hosting website set up 
+ - Acceptance criteria for user stories
+ - Discussion of Rate and Review additional feature 
