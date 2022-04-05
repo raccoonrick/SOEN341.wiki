@@ -200,3 +200,47 @@ _**  Note:_**
  - Hosting website set up 
  - Acceptance criteria for user stories
  - Discussion of Rate and Review additional feature 
+
+***
+## Sprint 4:
+
+### First Meeting: 03-20-2022 : 
+- The meeting was through discord at 9:00 pm, end time at 9:15 pm.
+
+**_Attendance:_**
+ - Fida Inthesar
+ - Dina Yashaev
+ - Tharsipa Nadarajah
+ - Carla Shawi 
+ - Ricky Mungcal
+
+**_Key points:_** 
+ - Review of sprint 3 scrum master meeting
+ - Architecture/ block diagram
+ - Test cases to be done by Sharjanan and Fida (April 1st deadline) (another meeting through discord chat 03-24-2022)
+
+### Meeting: 04-04-2022 :
+- The meeting was through discord at 9:00 pm, end time at 9:30 pm.
+
+**_Attendance:_**
+ - Ricky Mungcal
+ - Dina Yashaev
+ - Tharsipa Nadarajah
+ - Carla Shawi 
+ - Ahed Memas
+ - Jean-Philippe Forget
+ - Fida Inthesar
+ - Sharjanan Staniculas
+
+**_Key points:_** 
+ - Architecture Diagram to be reworked and sent to Scrum Master for updates (Ahed)
+ - Rate and Review to be worked on from the frontend side (Carla, Tharsipa & Dina)
+ - A few more test cases to be completed (J-P)
+ - Tweaks to be done on the order history page (Sharjanan)
+ - Code will be reviewed and commented on (Ricky)
+ - Powerpoint - set up by Dina, whole team will add in information
+ - Presentation will be filmed and J-P will present on his own. 
+ - Review report requirements and meet on Wednesday for breakdown. 
+
+Next meeting set up for Wednesday 04-06-2022 at 9:30 PM.
+
