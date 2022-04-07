@@ -10,6 +10,6 @@ Soenify is an online shopping store that provides users with an easy way to navi
 
 More to be added soon...
 
-## Architecture - Block Diagram
+## Architecture Diagram
 ![Block_Diagram_2](https://user-images.githubusercontent.com/68205863/158924089-283e8f67-98b8-466a-9378-052e404698b1.jpg)
 
