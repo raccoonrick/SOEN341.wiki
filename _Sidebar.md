@@ -4,5 +4,5 @@
 
 * [Meeting Minutes](https://github.com/raccoonrick/SOEN341/wiki/Meeting-Minutes)
 
-*[Architecture Diagram] (https://github.com/raccoonrick/SOEN341/wiki/architecture-block-diagram)
+*[Architecture Diagram] (https://github.com/raccoonrick/SOEN341/wiki/Architecture Diagram)
 
