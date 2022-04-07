@@ -1,3 +1,3 @@
-## burndown chart for sprint 2:
+## burndown chart 
 
-![](https://github.com/raccoonrick/SOEN341/blob/main/img/sprint2_burndownchart.png)
+Add when all issues are done.
