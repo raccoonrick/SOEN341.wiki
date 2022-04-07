@@ -244,3 +244,26 @@ _**  Note:_**
 
 Next meeting set up for Wednesday 04-06-2022 at 9:30 PM.
 
+
+### Meeting: 04-06-2022 :
+- The meeting was through discord at 9:30 pm, end time at 9:50 pm.
+
+**_Attendance:_**
+ - Ricky Mungcal
+ - Dina Yashaev
+ - Tharsipa Nadarajah
+ - Carla Shawi 
+ - Ahed Memas
+ - Jean-Philippe Forget
+ - Fida Inthesar
+ - Sharjanan Staniculas
+
+**_Key points:_** 
+ - Architecture Diagram - waiting on the Scrum Master's reply (Ahed)
+ - Rate and Review completed
+ - A few more test cases to be completed (J-P)
+ - Order History has a bit of work left (Sharjanan)
+ - Code reviewed and commented (Ricky)
+ - Powerpoint to be completed
+ - Presentation will be filmed and J-P will present on his own. (tomorrow) 
+ - Breakdown of report
