@@ -18,6 +18,3 @@ After all issues are done I'll add a screenshot of the overall burndown chart.
 Using this link, you can have access to the burndown chart of each sprint
 
 http://radekstepan.com/burnchart/#!/raccoonrick/SOEN341
-
-## Acceptance test cases
-[soen341TestCases.xlsx](https://github.com/raccoonrick/SOEN341/files/8447518/soen341TestCases.xlsx)
